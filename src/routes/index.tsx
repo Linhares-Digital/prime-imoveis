@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, BedDouble, Building2, Check,
+  ArrowDown, ArrowRight, ArrowUpRight, BedDouble, Building2,
   ChevronDown, Heart, KeyRound, MapPin, Menu, Phone, Ruler, Search,
   ShieldCheck, SlidersHorizontal, Sparkles, X, CarFront, Bath,
 } from "lucide-react";
