@@ -81,21 +81,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Café Aurora — café de bairro, torra própria" },
+      { title: "Prime Imóveis | O lugar certo para o seu próximo capítulo" },
       {
         name: "description",
         content:
-          "Café Aurora: grãos torrados em pequenos lotes, bolo quentinho e mesa na calçada. Aberto de terça a domingo.",
+          "Prime Imóveis: venda, aluguel e administração de imóveis residenciais e comerciais.",
       },
-      { name: "author", content: "Café Aurora" },
+      { name: "author", content: "Prime Imóveis" },
       { property: "og:title", content: "Café Aurora" },
       {
         property: "og:description",
-        content: "Café de bairro, torra própria, mesa na calçada.",
+        content: "Encontramos espaços que combinam com seus planos.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      
     ],
     links: [
       {
@@ -123,7 +123,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
