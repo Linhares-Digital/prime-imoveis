@@ -8,7 +8,7 @@ import {
 
 const WHATSAPP_NUMBER = "5562994897943"; // Configure com DDI + DDD + número, somente dígitos.
 const PHONE_DISPLAY = "(62) 99489-7943";
-const ADDRESS = "Endereço da imobiliária a configurar";
+const ADDRESS = "Atendimento online — Goiânia e região";
 
 type Property = {
   id: number; title: string; type: "Residencial" | "Comercial"; deal: "Venda" | "Aluguel";
