@@ -6,8 +6,8 @@ import {
   ShieldCheck, SlidersHorizontal, Sparkles, X, CarFront, Bath,
 } from "lucide-react";
 
-const WHATSAPP_NUMBER = ""; // Configure com DDI + DDD + número, somente dígitos.
-const PHONE_DISPLAY = "Configure o telefone";
+const WHATSAPP_NUMBER = "5562994897943"; // Configure com DDI + DDD + número, somente dígitos.
+const PHONE_DISPLAY = "(62) 99489-7943";
 const ADDRESS = "Endereço da imobiliária a configurar";
 
 type Property = {
