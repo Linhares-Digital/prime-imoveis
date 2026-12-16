@@ -172,7 +172,7 @@
 .outline-button { display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:14px 21px; border:1px solid #ffffff66; border-radius:7px; color:white; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; transition:background .3s,border .3s,transform .3s; }
 .outline-button:hover { transform:translateY(-3px); background:#ffffff16; border-color:#e3c68f; }
 .hero-prime { background:#101d34; }
-.hero-photo { background-image:url("https://images.unsplash.com/photo-160060 liquidity?auto=format&fit=crop&w=2200&q=90"); background-image:url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90"); background-position:center 48%; background-size:cover; transform:scale(1.025); animation:heroReveal 1.2s ease both; }
+.hero-photo { background-image:url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90"); background-position:center 48%; background-size:cover; transform:scale(1.025); animation:heroReveal 1.2s ease both; }
 .hero-overlay { background:linear-gradient(90deg,rgba(10,22,42,.96) 0%,rgba(12,27,49,.82) 44%,rgba(12,27,49,.34) 100%),linear-gradient(0deg,rgba(9,20,37,.62),transparent 42%); }
 .hero-copy { animation:copyReveal .9s .15s both; }
 .gold-italic { color:#e5c98f; font-style:italic; }
